@@ -1,9 +1,0 @@
-# Contract
-
-What will my contracts bring in this year?
-
-Billed time, projects and retainers, with unbilled hours, late payers, the tax to put aside worked out, and the dates it is due.
-
-- Not open yet. A person can ask for it at https://contract.yearyield.dev/ and get an email when it opens.
-- Every industry: https://yearyield.dev/llms.txt
-- Made by Magnitude Inc., as part of OpenOrigin (https://openorigin.sh).
